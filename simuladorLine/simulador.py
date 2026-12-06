@@ -54,7 +54,18 @@ def main():
     ap.add_argument('--pasta-trabalho', default=None,
                     help='pasta em que o programa roda e onde ficam os arquivos da rodada, como o checkpoint '
                          '(padrão: a pasta do programa; o avalia.py e o lote.py usam uma cópia por rodada)')
+    ap.add_argument('--registro', default=None,
+                    help='(sem janela) grava neste arquivo .jsonl, a cada 50 ms, o que o robô fez e o que '
+                         'o programa leu e mandou (sim/registro.py; quem lê é o tutor/resumo.py)')
     ap.add_argument('--editor', action='store_true', help='abre direto no editor de mapas')
+    ap.add_argument('--grava-camera', default=None, metavar='PASTA',
+                    help='grava os quadros que o programa lê da câmera de linha em PASTA/imagens e a máscara '
+                         'de classes (0 fundo, 1 linha, 2 verde, 3 vermelho, 4 prata, 255 ignorar) em '
+                         'PASTA/mascaras, para treinar rede de segmentação (robô com "camera_linha")')
+    ap.add_argument('--grava-intervalo', type=float, default=0.3, metavar='S',
+                    help='(com --grava-camera) no máximo um quadro a cada S segundos simulados (padrão 0.3)')
+    ap.add_argument('--grava-so-foto', action='store_true',
+                    help='(com --grava-camera) grava só as fotos, sem as máscaras')
     a = ap.parse_args()
 
     robo = a.robo
@@ -80,11 +91,18 @@ def main():
     sim.modo_lop = a.lop
     sim.set_fator(a.velocidade)
     sim.pasta_trabalho = a.pasta_trabalho
+    if a.grava_camera:
+        sim.grava_camera = os.path.abspath(a.grava_camera)
+        sim.grava_intervalo = a.grava_intervalo
+        sim.grava_mascara = not a.grava_so_foto
+        if not cfg.get('camera_linha'):
+            print(f'aviso: o robô {os.path.basename(robo)} não tem câmera de linha: --grava-camera não grava nada '
+                  f'(use --robo robo_4x4_camera.json)')
     if a.semente_bolinhas is not None:
         sim.jogar_bolinhas(a.semente_bolinhas)
 
     if a.sem_janela:
-        roda_sem_janela(sim, a.tempo, a.resultado)
+        roda_sem_janela(sim, a.tempo, a.resultado, a.registro)
     else:
         from sim.gui import Interface
         ui = Interface(sim, os.path.join(RAIZ, 'mapas'), RAIZ)
@@ -93,8 +111,11 @@ def main():
         ui.rodar()
 
 
-def roda_sem_janela(sim, tempo, arq_resultado=None):
+def roda_sem_janela(sim, tempo, arq_resultado=None, arq_registro=None):
     sim.enter_automatico = True          # ninguém para apertar Enter: o input() do programa segue na hora
+    if arq_registro:
+        from sim.registro import Registro
+        sim.registro = Registro(sim)
     sim.nova_rodada()
     sim.iniciar_rodada()
     j = sim.juiz
@@ -126,6 +147,10 @@ def roda_sem_janela(sim, tempo, arq_resultado=None):
         }
         with open(arq_resultado, 'w', encoding='utf-8') as f:
             json.dump(res, f, ensure_ascii=False, indent=1)
+    if arq_registro:
+        sim.registro.grava(arq_registro, {
+            'motivo': motivo, 'total': total, 'lop': info.get('LoP', 0), 'chegou': j.fim == 'robô parou na chegada',
+            'tempo': round(j.tempo, 2), 'passo': j.idx, 'passos': max(0, j.n - 1)})
     print('\n================ RESULTADO ================')
     for (t, txt, p) in j.eventos:
         print(f'{int(t // 60)}:{t % 60:05.2f}  {p:+4d}  {txt}' if p else f'{int(t // 60)}:{t % 60:05.2f}        {txt}')

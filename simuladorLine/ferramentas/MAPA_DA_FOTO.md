@@ -204,3 +204,63 @@ duas metades baterem.
   diagonal): foi por causa delas que o simulador ganhou a lombada solta `{u, v, ang, comp}`.
 * Validação: o caminho do juiz fechou com 43 passos; o exemplo da Line roda nele (70 pontos, 18 LoPs:
   não foi feito para essa pista).
+
+## Lições da pista do laboratório (18/11/2026)
+
+`mapas/pista_laboratorio.json`, de 6 fotos em `fotos_mapa/lab_a` a `lab_f` (a `descricao.json` está na
+`lab_d`, a foto do tabuleiro grande).
+* A pista era fita em tabuleiros grandes, fora da grade de 30 cm (linhas a 10-15 cm umas das outras).
+  Não dá para calibrar e casar ladrilho por ladrilho: o mapa ficou **esquemático** (cada trecho no
+  ladrilho oficial mais parecido, mesma ordem e mesmas ligações, distâncias aproximadas).
+* A escala saiu de um ladrilho oficial solto em cima do tabuleiro (o do círculo, 30 cm) e foi conferida
+  pela largura da fita na vista de cima (19 mm).
+* Com várias fotos, primeiro descubra a orientação de cada uma (onde ficam a área, a chegada, os
+  triângulos) e escolha um norte comum; depois junte as peças.
+* Quem decide o caminho é o **lado do verde**: confira cada um de perto com `recorta` (na foto geral,
+  dois pareciam estar do lado errado). Becos com 2 verdes (`tile-16_2`) explicam os trechos que acabam
+  no meio do nada; laço com verde que manda seguir é desvio.
+* O canto centrado é o `tile-21` (o `tile-3` tem a linha encostada na borda).
+
+## Lições da mesa de treino da competição (25/11/2026)
+
+`mapas/pista_treino_competicao.json`, de uma foto tirada sentado, quase rasante (perspectiva forte).
+* Mesmo assim, 10 cruzamentos de emendas de um tabuleiro plano deram uma calibração com erro < 10 mm, que
+  valeu para o tabuleiro inteiro (7 x 3): vale a pena achar as emendas com `recorta --emendas` antes.
+* O `vista` grava na pasta de onde se roda: passe `--saida fotos_mapa/<nome>/...`. `--area` é em ladrilhos
+  (x0,y0,x1,y1).
+* Ladrilhos oficiais casam com nota < 4 mm; os que ficam acima de ~10 são os tortos pela subida, os escondidos
+  (bloco em cima) e os que têm duas peças de linha (o `tile-4` resolveu um canto + diagonal).
+* Antes de montar, trace o caminho na foto pelos verdes: aqui ele passava duas vezes pelo mesmo cruzamento
+  (ida reto, retorno com 2 verdes, volta virando), e o juiz fechou de primeira com essa leitura.
+* No PowerShell, `--pistas a,b` sem aspas vira dois argumentos: use `'a,b'`.
+
+## Lições das duas pistas da competição (26/11/2026)
+
+`mapas/pista_competicao_a.json` e `pista_competicao_b.json` (`fotos_mapa/competicao_a/`, `competicao_b/`).
+* Cantos da mesa são ruins para calibrar (o canto da frente sai da foto, o de trás fica atrás da área). As
+  **emendas do chão da área de resgate** (bem visíveis, sem linha por cima) deram a grade certa na pista A.
+* Linhas a mais que a grade: os cruzamentos e as curvas ficam no meio do ladrilho; se dois cruzamentos vizinhos
+  estão a 1,3 ladrilho um do outro na vista, a escala está errada (a mesa tinha 8 colunas, não 10).
+* Coisas altas (plataformas, rampas, a fita vermelha em cima de uma ponte) aparecem deslocadas para longe da
+  câmera na vista de cima: a posição de verdade é a das pernas no chão.
+* Ponte com ladrilho embaixo (duas camadas na mesma célula): o caminho só sobe para a camada de cima se a altura
+  passar de 125 mm (metade dos 250 mm da camada), então a rampa de 1 ladrilho precisa de mais de 22,6°. Sem
+  ladrilho embaixo, qualquer ângulo serve. Rampa comprida sem mudar de camada: `inclinacao` nos ladrilhos.
+* Verde: no `caminhos` do catálogo dá para procurar o ladrilho pelo comportamento (de onde entra, para onde
+  sai); `tile-32` = cruzamento com verdes em diagonal, `tile-31` = 2 verdes do mesmo lado (volta), `tile-30` =
+  um verde, `tile-16` = T com um verde, `tile-16_2` = T com 2 verdes.
+* Foto de lado, de perto, com o tabuleiro da direita deslocado (B): a calibração não fecha (erros de 20-46 mm e
+  linhas fora do meio dos ladrilhos). O mapa ficou **esquemático**, como o do laboratório.
+* `vista --area` com número negativo: escreva `'--area=-3,-1,9,9'` (sem o `=`, o argparse acha que é outra opção).
+
+## Lições da terceira pista da competição (27/11/2026)
+
+`mapas/pista_competicao_c.json` (`fotos_mapa/competicao_c/`), mesa comprida com a área no meio.
+* A caixa da área pode passar para fora da mesa (aqui uns 11 cm para trás): calibre pelas emendas do chão dela e
+  depois **desloque os pontos** (some/subtraia mm no X/Y de todos) para a grade cair nos tabuleiros.
+* Com a lente deformando as pontas da mesa, a grade de cada tabuleiro sai melhor pelo **meio das linhas retas**
+  (elas passam no meio do ladrilho): as distâncias entre elas dão o tamanho do ladrilho naquele trecho.
+* Verde pequeno e coberto de palito: `recorta` com `--zoom 6` só em volta do cruzamento resolve o quadrante.
+* Para achar o ladrilho pelo comportamento sem a figura: um script que percorre `Catalogo().caminhos(nome, rot)`
+  e filtra pelas entradas/saídas pedidas (`'O>L'`, `'L>S'`...). `tile-41`: rot 0 braço N, 90 L, 180 S, 270 O;
+  `tile-12` (curva): rot 0 O-S, 90 N-O, 180 L-N, 270 S-L.
