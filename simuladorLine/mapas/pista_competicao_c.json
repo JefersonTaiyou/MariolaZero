@@ -149,14 +149,14 @@
    "rot": 90,
    "obstaculos": [
     {
-     "larg": 60,
-     "comp": 60,
-     "altura": 150,
+     "larg": 65,
+     "comp": 65,
+     "altura": 220,
      "ang": 0,
-     "fixo": false,
+     "fixo": true,
      "massa_kg": 1.5,
      "u": 150,
-     "v": 168
+     "v": 264
     }
    ],
    "detritos": 8
@@ -242,14 +242,14 @@
    "rot": 90,
    "obstaculos": [
     {
-     "larg": 60,
-     "comp": 60,
-     "altura": 150,
+     "larg": 100,
+     "comp": 120,
+     "altura": 250,
      "ang": 0,
-     "fixo": false,
+     "fixo": true,
      "massa_kg": 1.5,
      "u": 150,
-     "v": 32
+     "v": 68
     }
    ],
    "detritos": 6

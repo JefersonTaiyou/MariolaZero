@@ -106,7 +106,19 @@
    "y": 1,
    "z": 0,
    "tipo": "tile-21",
-   "rot": 0
+   "rot": 0,
+   "obstaculos": [
+    {
+     "larg": 60,
+     "comp": 60,
+     "altura": 150,
+     "ang": 90.0,
+     "fixo": false,
+     "massa_kg": 1.5,
+     "u": 144,
+     "v": 147
+    }
+   ]
   },
   {
    "x": 2,
