@@ -7,3 +7,6 @@ debs/
 # arquivos temporarios do envia.ps1
 upload_lista.txt
 upload_temp.tar.gz
+simuladorLIne/.venv/
+
+.venv/
