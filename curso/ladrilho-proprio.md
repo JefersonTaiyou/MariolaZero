@@ -9,66 +9,12 @@ Um ladrilho próprio pode ter 1 ladrilho (30 × 30 cm) ou ser um **bloco** de v�
 No mapa, ele funciona como os oficiais: os sensores enxergam o desenho e o juiz conta os pontos.
 
 Não basta pôr uma imagem na pasta. O simulador precisa saber **por onde o caminho passa** em cada
-ladrilho, e é isso que o juiz usa para saber se o robô seguiu o caminho certo. A ferramenta
-preenche essa parte sozinha quando o caminho é óbvio e pergunta o resto.
-
-## O jeito rápido (Windows)
-
-Tudo acontece com o arquivo `NovoLadrilho.bat`, na pasta `simuladorLine`.
-
-**1. Pegue um modelo.** Dê dois cliques no `NovoLadrilho.bat`. Ele grava os modelos em
-`simuladorLine\ladrilhos_proprios\modelos` (`modelo_1x1.png`, `modelo_2x1.png` e `modelo_2x2.png`) e
-abre essa pasta.
-
-![Modelo 2 x 2: as emendas e as marcas de onde a linha sai, em cinza](imagens/ladrilho_modelo.png)
-
-O modelo é branco, com as emendas dos ladrilhos e as marcas do meio de cada borda em cinza claro.
-Na hora de criar o ladrilho, o cinza some.
-
-**2. Desenhe.** Abra o modelo no Paint (botão direito → Abrir com → Paint) e desenhe por cima:
-
-* a **linha em preto**, passando pelas marcas cinza das bordas que ela usa (é ali que ela emenda com
-  o ladrilho vizinho);
-* **verde** onde tiver marcador, um quadrado de 12 × 12 pixels;
-* **vermelho** para a faixa da chegada, se tiver.
-
-No modelo, **1 pixel vale 2 mm**. A fita da regra tem de 1 a 2 cm, então use um **pincel de 8 a 10
-pixels**. Salve com **outro nome**, que vai ser o nome do ladrilho, por exemplo `curva_dupla.png`.
-
-![Um desenho 2 x 2: reta com um T, curva e uma reta com gap](imagens/ladrilho_desenho.png)
-
-**3. Arraste o desenho para cima do `NovoLadrilho.bat`.** Ele cria o ladrilho, mostra o que fez e
-abre uma imagem para você conferir:
-
-```
-tamanho: 2x2 ladrilho(s) (pelas emendas do modelo)
-treino_t_gap: bloco 2x2 gravado em ladrilhos_proprios/treino_t_gap.png
-  linha preta: ~21 mm de largura (fita da regra: 1 a 2 cm)
-  verdes (mm): 26x26 (o da regra tem 25x25)
-caminhos preenchidos sozinhos:
-  peça 1,0: N <-> S com gap
-  peça 1,1: N <-> O
-precisa de você:
-  peça 0,0: a linha só cruza a borda S (beco sem saída?): sem caminho
-  peça 0,1: a linha cruza 3 bordas (N, L, O): interseção. Diga por onde o robô entra e sai ...
-```
-
-**4. Use no editor.** No editor do simulador, o ladrilho novo aparece no **fim da paleta**. Se o
-simulador já estava aberto, ele percebe sozinho em até 1 segundo. Escolha o ladrilho, gire com R ou
-com a roda do mouse e clique numa célula. Um bloco entra inteiro, com o canto de cima à esquerda na
-célula clicada. Depois, cada peça é um ladrilho comum: aceita checkpoint, rampa, lombada...
-
-## O que a ferramenta faz sozinha
-
-* **Tamanho:** ela acha o tamanho pelas emendas cinza do modelo. Se você desenhou sem o modelo, ela
-  usa a proporção da imagem. Uma imagem quadrada vira 1 × 1; para um 2 × 2 sem modelo, diga
-  `--tamanho 2x2`.
+ladril????:?:??:/:??? 2x2 gravado em ladrilhos_proprios/treino_t_gap.png
+  linha preta: ~21 mm??????
+precisa de você:?????ois, cada peça é um ladrilho comum: aceita checkpoint, rampa, lombada...
+???  `--tamanho 2x2`.
 * **Cores:** ela limpa o desenho. Sobram só branco, preto, verde e vermelho, e pontinhos pequenos
-  (sujeira) somem. Linha que para a menos de 12 mm da borda é esticada até a borda, para emendar no
-  vizinho.
-* **Medidas:** ela diz a largura da linha e o tamanho dos verdes, e avisa se a linha ficou fina ou
-  grossa demais.
-* **Caminho:** em cada peça em que a linha cruza **exatamente duas bordas**, o caminho é óbvio. Ela
+  (???*Caminho:** em cada peça em que a linha cruza **exatamente duas bordas**, o caminho é óbvio. Ela
   preenche "entra por uma, sai pela outra", nos dois sentidos.
 * **Gap:** se nessa peça a linha se parte entre as duas bordas, ela marca **gap**, que vale 10 pontos
   quando o robô passa.
