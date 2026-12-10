@@ -68,6 +68,12 @@ int16_t z() {
 bool pretoNoMeio() {
   return linha.getReflexao(1) < PRETO || linha.getReflexao(2) < PRETO;
 }
+bool pretoNaDireita() {
+  return linha.getReflexao(3) < PRETO;
+}
+bool pretoNaEsquerda() {
+  return linha.getReflexao(0) < PRETO;
+}
 bool algumPreto() {
   for (uint8_t i = 0; i < 4; i++)
     if (linha.getReflexao(i) < PRETO) return true;
@@ -230,14 +236,14 @@ void obstaculo() {
   gira(70);
   uint32_t inicio = millis();
   while (millis() - inicio < 4000) {
-    if (algumPreto()) {
+    if (pretoNaDireita()) {
       break;
     }
-    anda(85, 52);
+    anda(85, 40);
   }
   andaMm(60);
   procuraLinhaGirando(1, 120);
-  andaMm(-100);
+  andaMm(-120);
 }
 
 void obstaculoCaixa() {
