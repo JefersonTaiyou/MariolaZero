@@ -27,6 +27,21 @@
      "rumo": "O"
     }
    }
+  },
+  "teste": {
+   "imagem": "teste.png",
+   "largura": 1,
+   "altura": 1,
+   "descricao": "ladrilho próprio",
+   "_fonte": "desenho teste.png",
+   "pecas": {
+    "0,0": {
+     "caminhos": {
+      "N": "S",
+      "S": "N"
+     }
+    }
+   }
   }
  }
 }
