@@ -38,7 +38,8 @@
    "y": 0,
    "z": 0,
    "tipo": "tile-12",
-   "rot": 0
+   "rot": 0,
+   "checkpoint": true
   },
   {
    "x": 3,
@@ -59,7 +60,19 @@
    "y": 1,
    "z": 0,
    "tipo": "tile-0",
-   "rot": 90
+   "rot": 90,
+   "obstaculos": [
+    {
+     "larg": 100,
+     "comp": 120,
+     "altura": 250,
+     "ang": 0.0,
+     "fixo": false,
+     "massa_kg": 1.5,
+     "u": 150,
+     "v": 152
+    }
+   ]
   },
   {
    "x": 6,
@@ -126,8 +139,10 @@
    "rot": 90,
    "lombadas": [
     {
-     "pos": 0.18,
-     "eixo": "NS"
+     "u": 150,
+     "v": 54,
+     "ang": 0,
+     "comp": 240
     }
    ]
   },
@@ -181,8 +196,10 @@
    "rot": 90,
    "lombadas": [
     {
-     "pos": 0.9,
-     "eixo": "NS"
+     "u": 150,
+     "v": 270,
+     "ang": 0.0,
+     "comp": 300
     }
    ]
   },

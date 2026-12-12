@@ -1,0 +1,1544 @@
+{
+    "tileSet": "5c19d2439590f2d68b15b302",
+    "name": "M1-2",
+    "length": 6,
+    "height": 3,
+    "width": 7,
+    "duration": 480,
+    "finished": true,
+    "startTile": {
+        "x": 3,
+        "y": 5,
+        "z": 0
+    },
+    "startTile2": {
+        "x": 3,
+        "y": 0,
+        "z": 0
+    },
+    "tiles": {
+        "3,1,0": {
+            "x": 3,
+            "y": 1,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610e0",
+                "image": "exit.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "bottom": "top"
+                }
+            },
+            "rot": 180,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                52
+            ],
+            "next": [],
+            "next_dir": [],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "6696599177412f61545576f4"
+        },
+        "3,0,0": {
+            "x": 3,
+            "y": 0,
+            "z": 0,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af9f",
+                "image": "tile-15.png",
+                "gaps": 0,
+                "intersections": 1,
+                "seesaw": 0,
+                "paths": {
+                    "top": "left",
+                    "right": "left",
+                    "left": "top"
+                }
+            },
+            "rot": 180,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                3,
+                51
+            ],
+            "next": [
+                "4,0,0",
+                "3,1,0"
+            ],
+            "next_dir": [
+                "right",
+                "bottom"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f5d"
+        },
+        "2,0,0": {
+            "x": 2,
+            "y": 0,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610e2",
+                "image": "ev2.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0
+            },
+            "rot": 0,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [],
+            "next": [],
+            "next_dir": [],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": 90,
+            "_id": "66965ded77412f6154557f5e"
+        },
+        "0,0,0": {
+            "x": 0,
+            "y": 0,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610e3",
+                "image": "ev3.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0
+            },
+            "rot": 270,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [],
+            "next": [],
+            "next_dir": [],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f5f"
+        },
+        "2,3,0": {
+            "x": 2,
+            "y": 3,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610e2",
+                "image": "ev2.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0
+            },
+            "rot": 180,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [],
+            "next": [],
+            "next_dir": [],
+            "checkPoint": false,
+            "evacEntrance": 90,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f60"
+        },
+        "1,3,0": {
+            "x": 1,
+            "y": 3,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610e2",
+                "image": "ev2.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0
+            },
+            "rot": 180,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [],
+            "next": [],
+            "next_dir": [],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f61"
+        },
+        "0,3,0": {
+            "x": 0,
+            "y": 3,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610e3",
+                "image": "ev3.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0
+            },
+            "rot": 180,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [],
+            "next": [],
+            "next_dir": [],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f62"
+        },
+        "0,2,0": {
+            "x": 0,
+            "y": 2,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610e2",
+                "image": "ev2.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0
+            },
+            "rot": 270,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [],
+            "next": [],
+            "next_dir": [],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f63"
+        },
+        "0,1,0": {
+            "x": 0,
+            "y": 1,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610e2",
+                "image": "ev2.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0
+            },
+            "rot": 270,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [],
+            "next": [],
+            "next_dir": [],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f64"
+        },
+        "1,0,0": {
+            "x": 1,
+            "y": 0,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610e2",
+                "image": "ev2.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0
+            },
+            "rot": 0,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [],
+            "next": [],
+            "next_dir": [],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f65"
+        },
+        "1,1,0": {
+            "x": 1,
+            "y": 1,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610e1",
+                "image": "ev1.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0
+            },
+            "rot": 0,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [],
+            "next": [],
+            "next_dir": [],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f66"
+        },
+        "1,2,0": {
+            "x": 1,
+            "y": 2,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610e1",
+                "image": "ev1.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0
+            },
+            "rot": 0,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [],
+            "next": [],
+            "next_dir": [],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f67"
+        },
+        "2,1,0": {
+            "x": 2,
+            "y": 1,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610e2",
+                "image": "ev2.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0
+            },
+            "rot": 90,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [],
+            "next": [],
+            "next_dir": [],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f68"
+        },
+        "2,2,0": {
+            "x": 2,
+            "y": 2,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610e2",
+                "image": "ev2.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0
+            },
+            "rot": 90,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [],
+            "next": [],
+            "next_dir": [],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f69"
+        },
+        "3,5,0": {
+            "x": 3,
+            "y": 5,
+            "z": 0,
+            "tileType": {
+                "_id": "5976bc04d6ef2a2620cdfc86",
+                "image": "tile-55.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "top": "bottom"
+                }
+            },
+            "rot": 180,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                0
+            ],
+            "next": [
+                "3,4,0"
+            ],
+            "next_dir": [
+                "top"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f6a"
+        },
+        "3,3,0": {
+            "x": 3,
+            "y": 3,
+            "z": 0,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3afa5",
+                "image": "tile-21.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "bottom": "left",
+                    "left": "bottom"
+                }
+            },
+            "rot": 0,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                2
+            ],
+            "next": [
+                "2,3,0"
+            ],
+            "next_dir": [
+                "left"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66980b7c02ccda215bb6a78a"
+        },
+        "4,0,0": {
+            "x": 4,
+            "y": 0,
+            "z": 0,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af90",
+                "image": "tile-0.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 0,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                4,
+                50
+            ],
+            "next": [
+                "5,0,0",
+                "3,0,0"
+            ],
+            "next_dir": [
+                "right",
+                "left"
+            ],
+            "checkPoint": true,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f6d"
+        },
+        "5,0,0": {
+            "x": 5,
+            "y": 0,
+            "z": 0,
+            "tileType": {
+                "_id": "5975fb67038dda73c0f5ddbb",
+                "image": "tile-67.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 0,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                5,
+                49
+            ],
+            "next": [
+                "6,0,0",
+                "4,0,0"
+            ],
+            "next_dir": [
+                "right",
+                "left"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66966d1277412f615455f1ff"
+        },
+        "6,0,0": {
+            "x": 6,
+            "y": 0,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610da",
+                "image": "tile-73.png",
+                "gaps": 0,
+                "intersections": 2,
+                "seesaw": 0,
+                "paths": {
+                    "right": "bottom",
+                    "bottom": "right"
+                }
+            },
+            "rot": 90,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                6,
+                48
+            ],
+            "next": [
+                "6,1,0",
+                "5,0,0"
+            ],
+            "next_dir": [
+                "bottom",
+                "left"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "6696614b77412f6154559aee"
+        },
+        "3,5,2": {
+            "x": 3,
+            "y": 5,
+            "z": 2,
+            "tileType": {
+                "_id": "5976b9b7607ff6242c06a614",
+                "image": "tile-71.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "bottom": "left",
+                    "left": "bottom"
+                }
+            },
+            "rot": 180,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                14,
+                40
+            ],
+            "next": [
+                "3,4,2",
+                "4,5,2"
+            ],
+            "next_dir": [
+                "top",
+                "right"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66966d1277412f615455f201"
+        },
+        "3,4,2": {
+            "x": 3,
+            "y": 4,
+            "z": 2,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af98",
+                "image": "tile-8.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 270,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                15,
+                39
+            ],
+            "next": [
+                "3,3,2",
+                "3,5,2"
+            ],
+            "next_dir": [
+                "top",
+                "bottom"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66966d1277412f615455f202"
+        },
+        "3,1,2": {
+            "x": 3,
+            "y": 1,
+            "z": 2,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3afa5",
+                "image": "tile-21.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "bottom": "left",
+                    "left": "bottom"
+                }
+            },
+            "rot": 270,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                18,
+                36
+            ],
+            "next": [
+                "4,1,2",
+                "3,2,2"
+            ],
+            "next_dir": [
+                "right",
+                "bottom"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f76"
+        },
+        "4,1,0": {
+            "x": 4,
+            "y": 1,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd29b204466244ba56a1f",
+                "image": "tile-16_2.png",
+                "gaps": 0,
+                "intersections": 1,
+                "seesaw": 0,
+                "paths": {
+                    "top": "top",
+                    "right": "top",
+                    "left": "top"
+                }
+            },
+            "rot": 180,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                27
+            ],
+            "next": [
+                "4,2,0"
+            ],
+            "next_dir": [
+                "bottom"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f77"
+        },
+        "4,1,2": {
+            "x": 4,
+            "y": 1,
+            "z": 2,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610df",
+                "image": "seesaw.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 1,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 0,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                19,
+                35
+            ],
+            "next": [
+                "5,1,2",
+                "3,1,2"
+            ],
+            "next_dir": [
+                "right",
+                "left"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66966d1277412f615455f205"
+        },
+        "5,1,2": {
+            "x": 5,
+            "y": 1,
+            "z": 2,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3afa5",
+                "image": "tile-21.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "bottom": "left",
+                    "left": "bottom"
+                }
+            },
+            "rot": 0,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                20,
+                34
+            ],
+            "next": [
+                "5,2,2",
+                "4,1,2"
+            ],
+            "next_dir": [
+                "bottom",
+                "left"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f79"
+        },
+        "4,2,0": {
+            "x": 4,
+            "y": 2,
+            "z": 0,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3afa2",
+                "image": "tile-18.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 90,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                26,
+                28
+            ],
+            "next": [
+                "4,1,0",
+                "4,3,0"
+            ],
+            "next_dir": [
+                "top",
+                "bottom"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66966d1277412f615455f207"
+        },
+        "5,4,1": {
+            "x": 5,
+            "y": 4,
+            "z": 1,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610da",
+                "image": "tile-73.png",
+                "gaps": 0,
+                "intersections": 2,
+                "seesaw": 0,
+                "paths": {
+                    "right": "bottom",
+                    "bottom": "right"
+                }
+            },
+            "rot": 180,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                23,
+                31
+            ],
+            "next": [
+                "4,4,1",
+                "5,3,1"
+            ],
+            "next_dir": [
+                "left",
+                "top"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66980b7c02ccda215bb6a795"
+        },
+        "4,4,1": {
+            "x": 4,
+            "y": 4,
+            "z": 1,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3afa8",
+                "image": "tile-24.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "bottom": "left",
+                    "left": "bottom"
+                }
+            },
+            "rot": 180,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                24,
+                30
+            ],
+            "next": [
+                "4,3,1",
+                "5,4,1"
+            ],
+            "next_dir": [
+                "top",
+                "right"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66966d1277412f615455f209"
+        },
+        "5,3,1": {
+            "x": 5,
+            "y": 3,
+            "z": 1,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af90",
+                "image": "tile-0.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 90,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                22,
+                32
+            ],
+            "next": [
+                "5,4,1",
+                "5,2,1"
+            ],
+            "next_dir": [
+                "bottom",
+                "top"
+            ],
+            "checkPoint": true,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f7f"
+        },
+        "4,5,1": {
+            "x": 4,
+            "y": 5,
+            "z": 1,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af90",
+                "image": "tile-0.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 0,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": true
+            },
+            "index": [
+                13
+            ],
+            "next": [
+                "3,5,2"
+            ],
+            "next_dir": [
+                "left"
+            ],
+            "levelUp": "left",
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f80"
+        },
+        "5,5,1": {
+            "x": 5,
+            "y": 5,
+            "z": 1,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610e9",
+                "image": "tile-53.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 0,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                12,
+                42
+            ],
+            "next": [
+                "4,5,1",
+                "6,5,1"
+            ],
+            "next_dir": [
+                "left",
+                "right"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66980d1602ccda215bba1efd"
+        },
+        "6,5,1": {
+            "x": 6,
+            "y": 5,
+            "z": 1,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af9c",
+                "image": "tile-12.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "bottom": "left",
+                    "left": "bottom"
+                }
+            },
+            "rot": 90,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                11,
+                43
+            ],
+            "next": [
+                "5,5,1",
+                "6,4,1"
+            ],
+            "next_dir": [
+                "left",
+                "top"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f82"
+        },
+        "6,4,1": {
+            "x": 6,
+            "y": 4,
+            "z": 1,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af90",
+                "image": "tile-0.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 270,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": true
+            },
+            "index": [
+                44
+            ],
+            "next": [
+                "6,3,0"
+            ],
+            "next_dir": [
+                "top"
+            ],
+            "levelDown": "top",
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "6696614b77412f6154559b07"
+        },
+        "3,3,2": {
+            "x": 3,
+            "y": 3,
+            "z": 2,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3afa4",
+                "image": "tile-20.png",
+                "gaps": 1,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 90,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                16,
+                38
+            ],
+            "next": [
+                "3,2,2",
+                "3,4,2"
+            ],
+            "next_dir": [
+                "top",
+                "bottom"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "6696614b77412f6154559b00"
+        },
+        "3,2,2": {
+            "x": 3,
+            "y": 2,
+            "z": 2,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af98",
+                "image": "tile-8.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 90,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                17,
+                37
+            ],
+            "next": [
+                "3,1,2",
+                "3,3,2"
+            ],
+            "next_dir": [
+                "top",
+                "bottom"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "6696614b77412f6154559b01"
+        },
+        "5,2,2": {
+            "x": 5,
+            "y": 2,
+            "z": 2,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af90",
+                "image": "tile-0.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 90,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": true
+            },
+            "index": [
+                21
+            ],
+            "next": [
+                "5,3,1"
+            ],
+            "next_dir": [
+                "bottom"
+            ],
+            "levelDown": "bottom",
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "6696614b77412f6154559b02"
+        },
+        "4,3,1": {
+            "x": 4,
+            "y": 3,
+            "z": 1,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af90",
+                "image": "tile-0.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 270,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": true
+            },
+            "index": [
+                25
+            ],
+            "next": [
+                "4,2,0"
+            ],
+            "next_dir": [
+                "top"
+            ],
+            "levelDown": "top",
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "6696614b77412f6154559b03"
+        },
+        "4,3,0": {
+            "x": 4,
+            "y": 3,
+            "z": 0,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af90",
+                "image": "tile-0.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 90,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": true
+            },
+            "index": [
+                29
+            ],
+            "next": [
+                "4,4,1"
+            ],
+            "next_dir": [
+                "bottom"
+            ],
+            "levelUp": "bottom",
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "6696614b77412f6154559b04"
+        },
+        "5,2,1": {
+            "x": 5,
+            "y": 2,
+            "z": 1,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af90",
+                "image": "tile-0.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 90,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": true
+            },
+            "index": [
+                33
+            ],
+            "next": [
+                "5,1,2"
+            ],
+            "next_dir": [
+                "top"
+            ],
+            "levelUp": "top",
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "6696614b77412f6154559b05"
+        },
+        "4,5,2": {
+            "x": 4,
+            "y": 5,
+            "z": 2,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af90",
+                "image": "tile-0.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 180,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": true
+            },
+            "index": [
+                41
+            ],
+            "next": [
+                "5,5,1"
+            ],
+            "next_dir": [
+                "right"
+            ],
+            "levelDown": "right",
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "6696614b77412f6154559b06"
+        },
+        "6,4,0": {
+            "x": 6,
+            "y": 4,
+            "z": 0,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af90",
+                "image": "tile-0.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 90,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": true
+            },
+            "index": [
+                10
+            ],
+            "next": [
+                "6,5,1"
+            ],
+            "next_dir": [
+                "bottom"
+            ],
+            "levelUp": "bottom",
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66965ded77412f6154557f70"
+        },
+        "6,1,0": {
+            "x": 6,
+            "y": 1,
+            "z": 0,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af9d",
+                "image": "tile-13.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 90,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                7,
+                47
+            ],
+            "next": [
+                "6,2,0",
+                "6,0,0"
+            ],
+            "next_dir": [
+                "bottom",
+                "top"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66966d1277412f615455f217"
+        },
+        "6,2,0": {
+            "x": 6,
+            "y": 2,
+            "z": 0,
+            "tileType": {
+                "_id": "570c27c3f5a9dabe23f3af98",
+                "image": "tile-8.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 270,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                8,
+                46
+            ],
+            "next": [
+                "6,3,0",
+                "6,1,0"
+            ],
+            "next_dir": [
+                "bottom",
+                "top"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66966d1277412f615455f218"
+        },
+        "6,3,0": {
+            "x": 6,
+            "y": 3,
+            "z": 0,
+            "tileType": {
+                "_id": "58cfd6549792e9313b1610e5",
+                "image": "tile-49.png",
+                "gaps": 1,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 90,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                9,
+                45
+            ],
+            "next": [
+                "6,4,0",
+                "6,2,0"
+            ],
+            "next_dir": [
+                "bottom",
+                "top"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66966d1277412f615455f219"
+        },
+        "3,4,0": {
+            "x": 3,
+            "y": 4,
+            "z": 0,
+            "tileType": {
+                "_id": "5975fb67038dda73c0f5ddba",
+                "image": "tile-66.png",
+                "gaps": 0,
+                "intersections": 0,
+                "seesaw": 0,
+                "paths": {
+                    "right": "left",
+                    "left": "right"
+                }
+            },
+            "rot": 90,
+            "items": {
+                "obstacles": 0,
+                "speedbumps": 0,
+                "rampPoints": false
+            },
+            "index": [
+                1
+            ],
+            "next": [
+                "3,3,0"
+            ],
+            "next_dir": [
+                "top"
+            ],
+            "checkPoint": false,
+            "evacEntrance": -1,
+            "evacExit": -1,
+            "_id": "66980b7c02ccda215bb6a7a7"
+        }
+    },
+    "victims": {
+        "live": 2,
+        "dead": 1
+    }
+}
